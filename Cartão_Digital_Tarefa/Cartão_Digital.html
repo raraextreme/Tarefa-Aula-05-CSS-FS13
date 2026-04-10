@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão Digital - Raul Soares</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            width: 340px;
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 40px 20px 30px;
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+            background: white;
+            color: #2575fc;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .nome {
+            font-size: 28px;
+            font-weight: 800;
+        }
+
+        .cargo {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .conteudo {
+            padding: 30px 25px;
+            background: #f8f9fa;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: #25D366;
+            color: white;
+            padding: 14px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .btn.instagram {
+            background: #E1306C;
+        }
+
+        .btn.site {
+            background: #2575fc;
+        }
+
+        .btn span {
+            font-size: 22px;
+        }
+
+        .rodape {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <div class="logo">🎮</div>
+            <div class="nome">Raul de Melo Soares</div>
+            <div class="cargo">Desenvolvedor Front-End • VideogamesFortal</div>
+        </div>
+
+        <div class="conteudo">
+            <a href="https://wa.me/558596538585" target="_blank" class="btn">
+                <span>📱</span> Fale pelo WhatsApp
+            </a>
+            
+            <a href="https://instagram.com/seuusuario" target="_blank" class="btn instagram">
+                <span>📷</span> Visite meu Instagram
+            </a>
+            
+            <a href="https://seusite.com" target="_blank" class="btn site">
+                <span>🌐</span> Visite meu Site
+            </a>
+        </div>
+
+        <div class="rodape">
+            Fortaleza - CE • 2026
+        </div>
+    </div>
+
+</body>
+</html>
